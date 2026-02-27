@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Aksa | I'm Sorry</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <div id="app">
+        <!-- Opening Screen (Emotional Shock) -->
+        <section id="screen-intro" class="screen active">
+            <div class="content cinematic">
+                <h1 class="reveal-line">Aksa…</h1>
+                <p class="reveal-line">I saw a future with you.</p>
+                <p class="reveal-line">And I almost ruined it… because of my foolishness.</p>
+                <button id="btn-start" class="btn-primary">I need you to read this.</button>
+            </div>
+        </section>
+
+        <!-- The Real Apology (Handwritten Letter) -->
+        <section id="screen-apology" class="screen">
+            <div class="letter-container">
+                <div class="falling-tears" id="tears-container"></div>
+                <div class="letter">
+                    <p>My dearest Aksa,</p>
+                    <p>I’m writing this because sometimes my voice fails when my heart is this heavy. I’m not here to
+                        explain myself, or to tell you why I did what I did. There is no excuse for hurting the person I
+                        love most.</p>
+                    <p class="strong-line">"I didn’t lose the argument. I lost the moment I hurt you."</p>
+                    <p>I saw the pain in your eyes, and knowing I put it there is a weight I can barely carry. I never
+                        want to be the reason your eyes fill with tears, yet I was. I take full responsibility for my
+                        actions, my words, and my silence.</p>
+                    <p>You deserve a man who protects your heart, not someone who makes you feel like you have to defend
+                        it against him.</p>
+                    <p class="strong-line">"If loving you means learning, growing, and changing — then I choose that. I
+                        choose you."</p>
+                    <p>I am sorry, Aksa. Truly, deeply sorry.</p>
+                    <p class="signature">— Enosh</p>
+                </div>
+                <button id="btn-to-fear" class="btn-primary">Continue</button>
+            </div>
+        </section>
+
+        <!-- (Memories section removed as per user request) -->
+
+
+        <!-- The Fear Section -->
+        <section id="screen-fear" class="screen">
+            <div class="content central-message">
+                <div class="blur-wrapper">
+                    <p class="reveal-text">The scariest thought isn’t losing the argument…</p>
+                    <p class="reveal-text highlight">It’s losing you.</p>
+                </div>
+            </div>
+            <button id="btn-to-promises" class="btn-primary">I Promise...</button>
+        </section>
+
+        <!-- Promise Section -->
+        <section id="screen-promises" class="screen">
+            <div class="content">
+                <h2 class="section-title reveal-line">I Will Do Better.</h2>
+                <div class="promises-grid">
+                    <div class="promise-card">I will pause before reacting.</div>
+                    <div class="promise-card">I will listen to understand, not to reply.</div>
+                    <div class="promise-card">I will protect your heart like it’s my own.</div>
+                    <div class="promise-card">I will never let my foolishness be louder than my love again.</div>
+                </div>
+                <button id="btn-to-final" class="btn-primary">Last thing...</button>
+            </div>
+        </section>
+
+        <!-- Final Ending -->
+        <section id="screen-final" class="screen">
+            <div class="content ending-content">
+                <div class="final-text-wrapper">
+                    <h2 class="reveal-line">Aksa…</h2>
+                    <p class="reveal-line">I don’t want to be right.</p>
+                    <p class="reveal-line highlight">I want to be yours.</p>
+                </div>
+                <div class="final-actions" id="final-buttons">
+                    <button id="btn-forgive" class="btn-outline">❤️ Forgive Me</button>
+                    <button id="btn-build" class="btn-outline">💍 Let’s Build Us Again</button>
+                </div>
+                <div id="heart-merge-container" class="hidden">
+                    <div class="heart-split">
+                        <span class="heart-half left">💔</span>
+                        <span class="heart-half right">💔</span>
+                    </div>
+                    <div class="final-heart hidden">❤️</div>
+                    <p class="thank-you-message">Thank you for loving an imperfect man who is trying to become better
+                        for you.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
